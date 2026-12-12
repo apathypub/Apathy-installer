@@ -76,6 +76,7 @@
       { "name": "VLC", "id": "VideoLAN.VLC", "recommended": true },
       { "name": "Spotify", "id": "Spotify.Spotify", "noAdmin": true },
       { "name": "Audacity", "id": "Audacity.Audacity" },
+      { "name": "Klakk (3-day trial)", "id": "Klakk.Klakk" },
       { "name": "HandBrake", "id": "HandBrake.HandBrake" },
       { "name": "GIMP", "id": "GIMP.GIMP.3" },
       { "name": "Krita", "id": "KDE.Krita" },
