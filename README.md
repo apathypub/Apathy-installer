@@ -39,7 +39,7 @@ Linux images, a search over thousands of programs, and a version picker.
 
 ## Features
 
-- **109 programs in 7 categories:** browsers, runtimes, drivers, chat, media, games, coding tools,
+- **110 programs in 7 categories:** browsers, runtimes, drivers, chat, media, games, coding tools,
   system utilities and operating systems, each category split into groups with "Select all".
 - **Silent installs:** everything installs in the background, one after another, with live
   download progress and speed.
@@ -78,7 +78,7 @@ If it's missing, apathy tries to set it up by itself.
 | --- | --- | --- |
 | **Essentials** | Browsers, Archives & files, Runtimes | Chrome, Firefox, Brave, Opera / Opera GX, Vivaldi, 7-Zip, WinRAR, Everything, Acrobat Reader, SumatraPDF, Visual C++ 2015-2022 (x64 + x86), .NET Desktop Runtime 8, DirectX, Java |
 | **Drivers** | Graphics card, Processor & chipset, Motherboard, Peripherals, Everything else | NVIDIA app, AMD Adrenalin (graphics + Ryzen chipset), Intel Driver & Support Assistant, DDU, ASUS Armoury Crate, MSI Center, GIGABYTE, ASRock, Logitech G HUB / Options+, Razer Synapse 4, SteelSeries GG, Corsair iCUE 5, NZXT CAM, Snappy Driver Installer, FanControl, OpenRGB |
-| **Apps** | Messaging, Media, Office, Cloud & passwords | Discord, Telegram, Signal, Zoom, Teams, TeamSpeak 3, VLC, Spotify, Audacity, HandBrake, GIMP, Krita, Inkscape, LibreOffice, Obsidian, Notion, Google Drive, Dropbox, Bitwarden, KeePassXC |
+| **Apps** | Messaging, Media, Office, Cloud & passwords | Discord, Telegram, Signal, Zoom, Teams, TeamSpeak 3, VLC, Spotify, Audacity, Klakk (3-day trial), HandBrake, GIMP, Krita, Inkscape, LibreOffice, Obsidian, Notion, Google Drive, Dropbox, Bitwarden, KeePassXC |
 | **Games** | Launchers, Riot Games, Competitive & anti-cheat, Recording, Performance | Steam, Epic Games, EA app, Ubisoft Connect, GOG Galaxy, Minecraft, Valorant, League of Legends (EUNE / EUW), FACEIT AC + Client, OBS Studio, ShareX, MSI Afterburner, HWiNFO, CPU-Z, GPU-Z |
 | **Coding** | Editors & IDEs, Languages, Tools | VS Code, Visual Studio 2022, Notepad++, IntelliJ IDEA CE, PyCharm CE, Neovim, Python 3.13, Node.js LTS, JDK 21, Git, GitHub Desktop, Windows Terminal, PowerShell 7, Docker Desktop, Postman |
 | **System** | Tools, Remote access, Diagnostics | PowerToys, AutoHotkey, WizTree, qBittorrent, TeamViewer, AnyDesk, WinSCP, PuTTY, CrystalDiskInfo, Process Explorer, Malwarebytes |
